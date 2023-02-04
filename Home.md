@@ -1,5 +1,5 @@
 Wilink 8.8 patches for 5.4 kernel with Mesh and AP support
-| Patch | Needed with 5.4 | Accepted upstream | Comment  |
+| Patch | Needed with 5.4.70 | Accepted upstream | Comment  |
 | ---   | ---             | --                | --       |
 | [0001-mesh-mac80211-opcode-get-rate-for-metric-from-driver.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0001-mesh-mac80211-opcode-get-rate-for-metric-from-driver.patch?h=r8.8) | no | no | Original bitrate calc sufficient | 
 | [0002-wlcore-mesh-Add-support-for-RX-Boradcast-Key.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0002-wlcore-mesh-Add-support-for-RX-Boradcast-Key.patch?h=r8.8) | yes | [since 5.6](https://github.com/torvalds/linux/commit/cf33a7728bf27e6f8c5e9190410db85c11103699) | Needed for SAE |
@@ -12,3 +12,4 @@ Wilink 8.8 patches for 5.4 kernel with Mesh and AP support
 | [0009-mesh-Fix-healing-time-when-a-mesh-peer-is-disconnect.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0009-mesh-Fix-healing-time-when-a-mesh-peer-is-disconnect.patch?h=r8.8) | No | No | According to https://www.spinics.net/lists/linux-wireless/msg151989.html, this patch is wrong or not needed with more recent kernels; even back in 2016. |
 | [0010-mac80211-mesh-fixed-HT-ies-in-beacon-template.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0010-mac80211-mesh-fixed-HT-ies-in-beacon-template.patch?h=r8.8) | ??? | [No](https://linux.kernel.narkive.com/aoqeqOA4/patch-v3-3-3-mac80211-mesh-fixed-ht-ies-in-beacon-template) | |
 | [0011-Mesh-bypass-blockack-encryption-WORKAROUND.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0011-Mesh-bypass-blockack-encryption-WORKAROUND.patch?h=r8.8) | ??? | No |
+| [0012-mesh-frames-received-out-of-order.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0012-mesh-frames-received-out-of-order.patch?h=r8.8) | ??? | No |
