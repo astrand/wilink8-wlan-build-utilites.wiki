@@ -1,4 +1,4 @@
-Wilink 8.8 patches for 5.4 kernel
+Wilink 8.8 patches for 5.4 kernel with Mesh and AP support
 | Patch | Needed with 5.4 | Accepted upstream | Comment  |
 | ---   | ---             | --                | --       |
 | [0001-mesh-mac80211-opcode-get-rate-for-metric-from-driver.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0001-mesh-mac80211-opcode-get-rate-for-metric-from-driver.patch?h=r8.8) | no | no | Original bitrate calc sufficient | 
@@ -6,3 +6,4 @@ Wilink 8.8 patches for 5.4 kernel
 | [0003-ieee80211-mesh-handle-secured-PREQ-frames.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0003-ieee80211-mesh-handle-secured-PREQ-frames.patch?h=r8.8) | no | [since v4.8!](https://github.com/torvalds/linux/commit/46f6b06050b736dab4d41494dae27b883cddc365) | Should not be needed for 4.19 either |
 | [0004-mac80211-patch.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0004-mac80211-patch.patch?h=r8.8) | ??? | No | Description missing. NL80211_FEATURE_FULL_AP_CLIENT_STATE has been removed and added multiple times. If it only touched wlcore it could have been OK, but this one touches the global net/mac80211/main.c; this cannot be right in general |
 | [0005-wlcore-patch.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0005-wlcore-patch.patch?h=r8.8) | ??? | no | Description missing |
+| [0006-wl18xx-multi-role-AP-GO-doesn-t-work.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0006-wl18xx-multi-role-AP-GO-doesn-t-work.patch?h=r8.8) | No | No | Requires revert of https://github.com/torvalds/linux/commit/608fd7214323bd3bb2c288f68253e5bb634d4f49 |
