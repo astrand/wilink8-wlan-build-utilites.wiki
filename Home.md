@@ -18,3 +18,4 @@ Wilink 8.8 patches for 5.4 kernel with Mesh and AP support
 | [0015-Arp-Filtering-Add-protection-against-null-ip-address.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0015-Arp-Filtering-Add-protection-against-null-ip-address.patch?h=r8.8) | No | No | |
 | [0016-Mesh-get-lowest-signal-MP-implementation.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0016-Mesh-get-lowest-signal-MP-implementation.patch?h=r8.8) | No | No | |
 | [0017-New-NL-to-get-low-signal-mesh-peer.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0017-New-NL-to-get-low-signal-mesh-peer.patch?h=r8.8) | No | No | Depends on 0016 |
+| [0018-Adding-support-for-AP-MESH-multi-role.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0018-Adding-support-for-AP-MESH-multi-role.patch?h=r8.8) | Yes | No | |
