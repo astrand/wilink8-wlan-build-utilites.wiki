@@ -1,4 +1,4 @@
-Wilink 8.8 patches for 5.4 kernel with Mesh and AP support
+Wilink 8.8 patches for 5.4 kernel with Mesh and AP support. See also https://software-dl.ti.com/ecs/WiLink8/R8_8/change_log_R8_8.html .
 | Patch | Needed with 5.4.70 | Accepted upstream | Comment  |
 | ---   | ---             | --                | --       |
 | [0001-mesh-mac80211-opcode-get-rate-for-metric-from-driver.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0001-mesh-mac80211-opcode-get-rate-for-metric-from-driver.patch?h=r8.8) | no | no | Original bitrate calc sufficient | 
