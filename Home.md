@@ -1,5 +1,5 @@
-Wilink 8.8 patches for 5.10.72 kernel with Mesh and AP support. See also https://software-dl.ti.com/ecs/WiLink8/R8_8/change_log_R8_8.html .
-| Patch | Needed with 5.10.72 | Accepted upstream | Comment  |
+Wilink 8.9 patches for 6.6.120 kernel with Mesh and AP support. See also https://git.ti.com/cgit/wilink8-wlan/build-utilites/commit/?h=r8.9 .
+| Patch | Needed with 6.6.120 | Accepted upstream | Comment  |
 | ---   | ---             | --                | --       |
 | [0001-mesh-mac80211-opcode-get-rate-for-metric-from-driver.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0001-mesh-mac80211-opcode-get-rate-for-metric-from-driver.patch?h=r8.8) | no | no | Original bitrate calc sufficient | 
 | [0002-wlcore-mesh-Add-support-for-RX-Boradcast-Key.patch](https://git.ti.com/cgit/wilink8-wlan/build-utilites/tree/patches/kernel_patches/4.19.38/0002-wlcore-mesh-Add-support-for-RX-Boradcast-Key.patch?h=r8.8) | yes | [since 5.6](https://github.com/torvalds/linux/commit/cf33a7728bf27e6f8c5e9190410db85c11103699) | Needed for SAE |
